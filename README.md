@@ -1,16 +1,42 @@
-## Hi there 👋
+# Bonjour, je suis Paul Kalamba 👋
 
-<!--
-**paulkalambablr-cloud/paulkalambablr-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Technicien Réseaux & Systèmes | Administration système | Cybersécurité
 
-Here are some ideas to get you started:
+Passionné par les infrastructures informatiques, les réseaux et la sécurité des systèmes d'information, je développe mes compétences à travers des projets pratiques, des laboratoires techniques et la mise en œuvre d'environnements informatiques d'entreprise.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Domaines d'intérêt
+
+- Réseaux informatiques et infrastructures.
+- Administration des systèmes.
+- Routage, commutation et segmentation VLAN.
+- Sécurité des réseaux et contrôle des accès.
+- Virtualisation et infrastructures informatiques.
+- Supervision et services réseau.
+
+## 🛠️ Environnements et technologies
+
+- Cisco Packet Tracer
+- VMware Workstation
+- Windows Server
+- Linux
+- OPNsense
+- Active Directory
+- Outils de supervision et de cybersécurité
+
+## 🚀 Projet principal
+
+**AFRITECH – Infrastructure réseau d'entreprise multisite**
+
+Projet pratique de conception et de mise en œuvre d'une infrastructure réseau reliant plusieurs sites, avec segmentation VLAN, routage, services réseau, mécanismes de sécurité et administration centralisée.
+
+## 📚 Parcours technique
+
+- Préparation pratique à la certification CCNA.
+- Formation en réseaux et infrastructures informatiques.
+- Administration système.
+- Cybersécurité.
+
+## 🤝 Objectif
+
+Continuer à développer mes compétences techniques à travers des projets concrets, contribuer à des environnements informatiques professionnels et évoluer dans les domaines des réseaux, des systèmes et de la cybersécurité.
+
